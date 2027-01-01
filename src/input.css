@@ -3,9 +3,9 @@
 @tailwind utilities;
 
 @font-face {
-  font-family: "Dorost";
-  src: url("fonts/DorostUnderline.woff2") format("woff2");
-  font-weight: 400;
+  font-family: "Dana";
+  src: url("fonts/DanaVF.ttf") format("truetype");
+  font-weight: 100 900;
   font-display: swap;
 }
 
@@ -28,7 +28,7 @@
   }
   html { color-scheme: light; scroll-behavior: smooth; }
   html.dark { color-scheme: dark; }
-  body { font-feature-settings: "calt" 0; @apply bg-bg font-sans text-base leading-loose text-ink antialiased; }
+  body { @apply bg-bg font-sans text-base leading-loose text-ink antialiased; }
   :focus-visible { @apply outline outline-2 outline-offset-2 outline-brand; }
   ::selection { background: rgb(var(--brand) / .25); }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

@@ -15,7 +15,7 @@ module.exports = {
         warn: { DEFAULT: v('warn'), soft: v('warn-soft') },
         bad: { DEFAULT: v('bad'), soft: v('bad-soft') },
       },
-      fontFamily: { sans: ['Dorost', 'Tahoma', 'sans-serif'] },
+      fontFamily: { sans: ['Dana', 'Tahoma', 'sans-serif'] },
       boxShadow: { card: '0 1px 2px rgb(0 0 0 / .04), 0 6px 20px -8px rgb(0 0 0 / .10)' },
       keyframes: {
         // fill-mode برابر backwards است تا بعد از پایان، transform روی صفحه نماند

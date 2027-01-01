@@ -12,5 +12,3 @@
 npm ci
 npm run build
 ```
-
-قلم [درست، نسخهٔ نگارش](https://artlesshand.github.io/dorost-font/) با [مجوز SIL OFL 1.1](fonts/OFL.txt) استفاده شده است. برای خواندن متن آزمایش‌ها، نشانه‌گذاری خودکار ویرایشی غیرفعال است.
